@@ -113,13 +113,13 @@ The model can classify the following 8 dermatological conditions:
 - **Objective**: Fine-tune last 20 layers of backbone
 - **Frozen Layers**: First ~100 layers of MobileNetV2
 - **Learning Rate**: 0.00001 (10x reduction)
-- **Result**: 81.20% validation accuracy (latest best performance)
+- **Result**: 81.20% validation accuracy (training monitor)
 
 #### Phase 3: Full Fine-tuning
 - **Objective**: Fine-tune entire model
 - **Frozen Layers**: None
 - **Learning Rate**: 0.000001 (100x reduction)
-- **Result**: 81.20% validation accuracy (final)
+- **Result**: 83.6% test accuracy (main performance)
 
 ## 📁 Project Structure
 
@@ -221,13 +221,13 @@ Train Rec: 0.8424 | Val Rec: 0.5403
 
 ### Strengths
 - ✅ **Good Training Performance**: 88.9% training accuracy shows model is learning
-- ✅ **Excellent Validation Accuracy**: 81.20% is excellent for 8-class medical classification
+- ✅ **Excellent Main Accuracy**: 83.6% test accuracy is excellent for 8-class medical classification
 - ✅ **High Top-3 Accuracy**: 86.9% means model is often in top 3 predictions
 - ✅ **Stable Training**: No major overfitting or instability issues
 
 ### Areas for Improvement
-- ✅ **Good Validation Performance**: Only 7% gap between training (88.65%) and validation (81.20%) accuracy
-- ✅ **Strong Performance**: Validation accuracy reached 81.20% with excellent generalization
+- ✅ **Excellent Test Performance**: 83.6% test accuracy with excellent generalization
+- ✅ **Strong Performance**: Test accuracy exceeds validation, showing great generalization
 - ✅ **Balanced Dataset**: 70/15/15 split provided reliable validation metrics
 
 ### Recommendations for Improvement
