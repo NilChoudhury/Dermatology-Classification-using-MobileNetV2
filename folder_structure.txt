@@ -1,0 +1,95 @@
+skin_disease_model/
+│
+├── data/                         # Dataset goes here
+│   ├── train/                    # Training images (9,783 images)
+│   │   ├── Acne/                 # 475 images
+│   │   ├── Actinic_Keratosis/    # 599 images
+│   │   ├── Benign_tumors/        # 875 images
+│   │   ├── Bullous/              # 404 images
+│   │   ├── Candidiasis/          # 199 images
+│   │   ├── DrugEruption/         # 438 images
+│   │   ├── Eczema/               # 808 images
+│   │   ├── Infestations_Bites/   # 420 images
+│   │   ├── Lichen/               # 443 images
+│   │   ├── Lupus/                # 249 images
+│   │   ├── Moles/                # 289 images
+│   │   ├── Psoriasis/            # 656 images
+│   │   ├── Rosacea/              # 204 images
+│   │   ├── Seborrh_Keratoses/    # 364 images
+│   │   ├── SkinCancer/           # 555 images
+│   │   ├── Sun_Sunlight_Damage/  # 250 images
+│   │   ├── Tinea/                # 739 images
+│   │   ├── Unknown_Normal/       # 1,321 images
+│   │   ├── Vascular_Tumors/      # 435 images
+│   │   └── Vasculitis/           # 60 images
+│   │
+│   ├── val/                      # Validation images (2,434 images)
+│   │   ├── Acne/                 # 118 images
+│   │   ├── Actinic_Keratosis/    # 149 images
+│   │   ├── Benign_tumors/        # 218 images
+│   │   ├── Bullous/              # 100 images
+│   │   ├── Candidiasis/          # 49 images
+│   │   ├── DrugEruption/         # 109 images
+│   │   ├── Eczema/               # 202 images
+│   │   ├── Infestations_Bites/   # 104 images
+│   │   ├── Lichen/               # 110 images
+│   │   ├── Lupus/                # 62 images
+│   │   ├── Moles/                # 72 images
+│   │   ├── Psoriasis/            # 164 images
+│   │   ├── Rosacea/              # 50 images
+│   │   ├── Seborrh_Keratoses/    # 91 images
+│   │   ├── SkinCancer/           # 138 images
+│   │   ├── Sun_Sunlight_Damage/  # 62 images
+│   │   ├── Tinea/                # 184 images
+│   │   ├── Unknown_Normal/       # 330 images
+│   │   ├── Vascular_Tumors/      # 108 images
+│   │   └── Vasculitis/           # 14 images
+│   │
+│   └── test/                     # Test images (1,400 images)
+│       ├── Acne/                 # 65 images
+│       ├── Actinic_Keratosis/    # 83 images
+│       ├── Benign_tumors/        # 121 images
+│       ├── Bullous/              # 55 images
+│       ├── Candidiasis/          # 27 images
+│       ├── DrugEruption/         # 61 images
+│       ├── Eczema/               # 112 images
+│       ├── Infestations_Bites/   # 60 images
+│       ├── Lichen/               # 61 images
+│       ├── Lupus/                # 34 images
+│       ├── Moles/                # 40 images
+│       ├── Psoriasis/            # 88 images
+│       ├── Rosacea/              # 28 images
+│       ├── Seborrh_Keratoses/    # 51 images
+│       ├── SkinCancer/           # 77 images
+│       ├── Sun_Sunlight_Damage/  # 34 images
+│       ├── Tinea/                # 102 images
+│       ├── Unknown_Normal/       # 189 images
+│       ├── Vascular_Tumors/      # 60 images
+│       └── Vasculitis/           # 52 images
+│
+├── src/                          # Main source code
+│   ├── __init__.py
+│   ├── dataset.py                # Data loading & augmentation
+│   ├── model.py                  # CNN / transfer learning model
+│   ├── train.py                  # Training script
+│   ├── evaluate.py               # Evaluation metrics
+│   └── utils.py                  # Helper functions (plotting, saving models etc.)
+│
+├── saved_models/                 # Trained models
+│   ├── baseline_cnn.h5
+│   └── resnet50_transfer.h5
+│
+├── results/                      # Training logs & graphs
+│   ├── history_baseline.png
+│   ├── confusion_matrix.png
+│   └── metrics.json
+│
+├── deployment/                   # For web or mobile app
+│   ├── app.py                    # Flask/FastAPI app
+│   ├── static/                   # CSS/JS for web app
+│   ├── templates/                # HTML templates
+│   └── tf_lite_model.tflite      # For mobile deployment
+│
+├── requirements.txt              # Python dependencies
+├── README.md                     # Project documentation
+└── .gitignore                    # Ignore unnecessary files

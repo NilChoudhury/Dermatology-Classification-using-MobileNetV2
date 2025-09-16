@@ -1,0 +1,48 @@
+
+
+### **Slide 1 – Introduction & Problem Statement**
+
+* Skin diseases are common and often difficult to diagnose early
+* Manual diagnosis can be time-consuming and error-prone
+* Need for an **automated classification system** using deep learning
+
+---
+
+### **Slide 2 – Objectives**
+
+* Build a deep learning model to classify different types of general skin diseases
+* Improve accuracy of early detection and diagnosis support
+* Provide a foundation for integrating with real-world applications
+
+---
+
+### **Slide 3 – Dataset Details**
+
+* **Source:** Kaggle skin disease dataset
+* **Classes:** 8 skin disease categories (acne, bullous, candidiasis , infestation bites, lupus, psoriasis, rosacea, tinea.)
+* **Total samples:** 6927 labeled skin images
+* **Preprocessing (Planned):** Image resizing, augmentation, and normalization
+
+---
+
+### **Slide 4 – Proposed Model / Approach**
+
+* Use a **CNN-based deep learning model** (e.g., MobileNetV2)
+* Training in phases: initial head training → fine-tuning deeper layers
+
+---
+
+### **Slide 5 – Workflow Diagram**
+
+* **Dataset → Preprocessing → Deep Learning Model → Classification → Output**
+
+---
+
+### **Slide 6 – Future Scope & Web App Development**
+
+* Enhance model performance with larger datasets and better fine-tuning
+* Deploy as a **web application** for doctors/patients to upload images and get predictions
+* Potential integration into **mobile apps** for accessibility
+
+---
+
