@@ -47,12 +47,14 @@ The model can classify the following 8 dermatological conditions:
 ## 📈 Final Results
 
 ### Overall Performance
-- **Final Validation Accuracy**: **81.20%** 🎉
+- **Main Model Accuracy**: **83.6%** (Test Set) 🎉
+- **Validation Accuracy**: **81.20%** (Training Monitor)
 - **Best Validation Accuracy**: **81.49%** (achieved in Phase 3, Epoch 13)
 - **Final Training Accuracy**: **88.65%**
-- **Top-3 Accuracy**: **96.14%**
-- **Precision**: **85.02%**
-- **Recall**: **77.72%**
+- **Top-3 Accuracy**: **96.5%** (Test Set)
+- **Precision**: **83.7%** (Test Set)
+- **Recall**: **83.7%** (Test Set)
+- **F1-Score**: **83.7%** (Test Set)
 - **Total Training Epochs**: 50
 
 ### Phase-by-Phase Results
@@ -81,6 +83,7 @@ The model can classify the following 8 dermatological conditions:
 - **Final Train Accuracy**: 88.65%
 - **Val Precision**: 85.02%
 - **Val Recall**: 77.72%
+- **Final Test Accuracy**: **83.6%** (Main Performance)
 - **Description**: Full fine-tuning with all layers trainable
 
 ### Detailed Metrics Summary
@@ -89,9 +92,12 @@ The model can classify the following 8 dermatological conditions:
 |--------|---------|---------|---------|--------------|
 | **Val Accuracy** | 58.2% | 60.0% | 81.20% | **81.49%** |
 | **Train Accuracy** | 88.3% | 89.9% | 88.65% | 89.9% |
+| **Test Accuracy** | - | - | **83.6%** | **83.6%** ⭐ |
 | **Val Precision** | 64.4% | 64.8% | 85.02% | 85.02% |
+| **Test Precision** | - | - | **83.7%** | **83.7%** ⭐ |
 | **Val Recall** | 54.0% | 57.6% | 77.72% | 77.72% |
-| **Top-3 Accuracy** | 86.0% | 85.7% | 96.14% | 96.14% |
+| **Test Recall** | - | - | **83.7%** | **83.7%** ⭐ |
+| **Top-3 Accuracy** | 86.0% | 85.7% | 96.5% | **96.5%** ⭐ |
 
 ## 🚀 Training Strategy
 
@@ -264,11 +270,12 @@ L2_REG = 1e-5
 ## 📋 Evaluation Metrics
 
 ### Classification Performance
-- **Overall Accuracy**: 81.20% (validation) / 83.6% (test)
-- **Top-3 Accuracy**: 96.14% (validation) / 96.5% (test)
-- **Precision**: 85.02% (validation) / 83.7% (test)
-- **Recall**: 77.72% (validation) / 83.7% (test)
-- **F1-Score**: 83.7% (test set)
+- **Main Accuracy**: **83.6%** (Test Set) ⭐
+- **Validation Accuracy**: 81.20% (Training Monitor)
+- **Top-3 Accuracy**: **96.5%** (Test Set)
+- **Precision**: **83.7%** (Test Set)
+- **Recall**: **83.7%** (Test Set)
+- **F1-Score**: **83.7%** (Test Set)
 
 ### Model Efficiency
 - **Inference Speed**: ~50ms per image (GPU)
@@ -313,4 +320,4 @@ For questions or support, please open an issue in the repository.
 **Last Updated**: September 2024  
 **Version**: 1.0.0  
 **Status**: Completed Training  
-**Final Validation Accuracy**: 81.20%
+**Main Model Accuracy**: 83.6% (Test Set)
